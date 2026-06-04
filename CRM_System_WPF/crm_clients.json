@@ -1,0 +1,26 @@
+[
+  {
+    "FullName": "Ууу Моисей Батьковіч",
+    "Phone": "+69696969696",
+    "BirthDate": "2000-03-15T00:00:00",
+    "Interests": "Скейтами",
+    "LastContactDate": "2026-05-28T14:11:04.5743301+03:00",
+    "Comments": "[28.05.2026 12:56 Admin Admin_Kirill]: фуапф\n[28.05.2026 14:11 Admin Admin_Kirill]: Опа\n"
+  },
+  {
+    "FullName": "Глорі Холл Аврамович",
+    "Phone": "+00000000000",
+    "BirthDate": "2026-05-28T14:11:08.3930051+03:00",
+    "Interests": "Холами",
+    "LastContactDate": "2026-05-28T14:12:34.0647549+03:00",
+    "Comments": "[28.05.2026 14:12 Admin Admin_Kirill]: Найс смак\n"
+  },
+  {
+    "FullName": "Новий клієнт",
+    "Phone": "",
+    "BirthDate": "2026-05-28T14:14:20.0522639+03:00",
+    "Interests": "",
+    "LastContactDate": "2026-05-28T14:14:20.0522598+03:00",
+    "Comments": ""
+  }
+]
